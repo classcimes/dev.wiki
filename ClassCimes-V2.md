@@ -4,7 +4,7 @@ Bienvenue sur le Wiki ClassCimes !
 
 ## Ressources pour les gestionnaires de compétition
 
-  - [Installation et mise à jour](https://github.com/classcimes/wiki/installation)
+  - [Installation et mise à jour](https://github.com/classcimes/dev/wiki/Intallation)
   - Utilisation générale
   - Matériel supporté
   - Problèmes fréquemment rencontrés
