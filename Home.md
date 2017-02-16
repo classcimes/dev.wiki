@@ -1,28 +1,16 @@
 Bienvenue sur le Wiki ClassCimes !
 
-**ClassCimes est le nouveau logiciel de la FFME pour la gestion des compétitions, mais pas seulement. Pour en savoir un peu plus, et découvrir en quoi Compet'FFCK est différent de FFCanoe, [lisez la présentation](https://github.com/FFCK/compet-ffck/wiki/Presentation)...**
+**ClassCimes est le nouveau logiciel de la FFME pour la gestion des compétitions, mais pas seulement. Pour en savoir un peu plus, et découvrir en quoi ClassCimes V2 est différent du ClassCimes V1, [lisez la présentation](https://github.com/cFFCK/classcimes/wiki/Presentation)...**
 
 ## Ressources pour les gestionnaires de compétition
 
-  - [Installation et mise à jour](https://github.com/FFCK/compet-ffck/wiki/Installation)
+  - [Installation et mise à jour](https://github.com/classcimes/wiki/Installation)
   - Utilisation générale
-     - [Synchronisation des données](https://github.com/FFCK/compet-ffck/wiki/Synchronisation)
-     - [Récupération d'une compétition](https://github.com/FFCK/compet-ffck/wiki/R%C3%A9cup%C3%A9ration-d'une-comp%C3%A9tition)
-     - Pendant la compétition
-     - Finalisation d'une compétition
-  - Spécificités par activités
-     - Course en ligne
-     - Descente
-     - Freestyle
-     - Océan racing
-     - Slalom
   - Matériel supporté
   - Problèmes fréquemment rencontrés
-  - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions)
+  - [Suivi des versions](https://github.com/classcimes/wiki/Versions)
 
 ## Ressources pour les responsables de commissions
 
-  - [Fichiers de configuration](https://github.com/FFCK/compet-ffck/wiki/Configuration)
-  - [Editions](https://github.com/FFCK/compet-ffck/wiki/Editions)
   - Scripts
   - Connecteurs
