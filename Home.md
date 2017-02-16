@@ -7,9 +7,9 @@ Bienvenue sur le Wiki ClassCimes V2 !
   - [Installation et mise à jour](https://github.com/classcimes/dev/wiki/Installation)
   - Utilisation générale
   - Problèmes fréquemment rencontrés
-  - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions)
+  - [Suivi des versions](https://github.com/classcimes/dev/wiki/Versions)
 
 ## Ressources pour les responsables de commissions
-
+  - [Interface Calendrier](https://github.com/classcimes/dev/wiki/Calnedrier)
   - Scripts
   - Connecteurs
