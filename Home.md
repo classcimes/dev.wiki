@@ -10,6 +10,6 @@ Bienvenue sur le Wiki ClassCimes V2 !
   - [Suivi des versions](https://github.com/classcimes/dev/wiki/Versions)
 
 ## Ressources pour les responsables de commissions
-  - [Interface Calendrier](https://github.com/classcimes/dev/wiki/Calnedrier)
+  - [Interface Calendrier](https://github.com/classcimes/dev/wiki/Calendrier)
   - Scripts
   - Connecteurs
