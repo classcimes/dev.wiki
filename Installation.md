@@ -1,6 +1,6 @@
 ## Installation
 
-* Télécharger depuis le [site d'AGIL (http://www.agil.fr/download/install_classcimes_alpha4.exe)](http://www.agil.fr/download/install_classcimes_alpha4.exe) 
+* Télécharger depuis le site d'AGIL [(http://www.agil.fr/download/install_classcimes_alpha4.exe)](http://www.agil.fr/download/install_classcimes_alpha4.exe) 
 * Et Installer le logiciel
 
 ## Mise à jour
