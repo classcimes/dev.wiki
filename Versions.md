@@ -1,0 +1,5 @@
+# Suivi des versions de ClassCimes
+La page ci-dessous recense les évolutions (corrections de bug, ajouts de fonctionnalités) de ClassCimes, au fil des versions.
+
+## 22/02/2017 - Version 1.alpha5
+Pour validation Bloc Règles Officielle et Contest
