@@ -9,4 +9,4 @@ La page ci-dessous recense les évolutions (corrections de bug, ajouts de foncti
 * Télécharger depuis le site d'AGIL [(http://www.agil.fr/classcimes/download/liveclasscimes.exe)](http://www.agil.fr/classcimes/download/liveclasscimes.exe) 
 * Et Installer le logiciel
 
-* Sur le site de la FFME le live classcimes est installé sur [(http://http://classcimes.ffme.fr/live)](http://http://classcimes.ffme.fr/live) 
+* Sur le site de la FFME le live classcimes est installé sur [(http://classcimes.ffme.fr/live)](http://classcimes.ffme.fr/live) 
