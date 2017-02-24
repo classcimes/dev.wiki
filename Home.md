@@ -8,6 +8,7 @@ Bienvenue sur le Wiki ClassCimes V2 !
   - Utilisation générale
   - Problèmes fréquemment rencontrés
   - [Suivi des versions](https://github.com/classcimes/dev/wiki/Versions)
+  - [Live ClassCimes](https://github.com/classcimes/dev/wiki/Live)
 
 ## Ressources pour les responsables de commissions
   - [Interface Calendrier](https://github.com/classcimes/dev/wiki/Calendrier)
