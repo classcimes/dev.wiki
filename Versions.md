@@ -3,3 +3,6 @@ La page ci-dessous recense les évolutions (corrections de bug, ajouts de foncti
 
 ## 22/02/2017 - Version 1.alpha5
 Pour validation Bloc Règles Officielle et Contest
+
+## 23/02/2017 - Version 1.alpha6
+Pour validation Bloc Règles Officielle et Contest suite ...
