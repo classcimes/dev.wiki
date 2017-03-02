@@ -5,6 +5,8 @@ La page ci-dessous recense les évolutions (corrections de bug, ajouts de foncti
 * Fonctionne avec les dernières versions de PHP, MySQL et jQuery
 * Fonctionne avec les dernières versions du Wamp-Server (32 ou 64 bits)
 
+## 02/03/2017 - Correction pour la Difficulté et la Vitesse
+
 ## Installation 
 * Télécharger depuis le site d'AGIL [(http://www.agil.fr/classcimes/download/liveclasscimes.exe)](http://www.agil.fr/classcimes/download/liveclasscimes.exe) 
 * Et Installer le logiciel
